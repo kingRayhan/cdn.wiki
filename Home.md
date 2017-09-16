@@ -1,1 +1,1 @@
-Welcome to the cdn wiki!
+[Fonts](fonts.md)
